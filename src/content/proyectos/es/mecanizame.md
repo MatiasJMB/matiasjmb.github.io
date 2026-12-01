@@ -12,7 +12,7 @@ imagen: "/capturas/mecanizame.webp"
 repo: "https://github.com/MatiasJMB/mecanizame"
 demo: null
 privado: false
-orden: 7
+orden: 8
 galeria:
   - src: /capturas/galeria/mecanizame-clientes.webp
     ancho: 1600

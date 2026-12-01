@@ -6,7 +6,7 @@ export const trayectoria = {
         {
           titulo: 'Desarrollador full stack freelance',
           detalle:
-            'Sistemas web a medida para CBPFOOD (auditorías sanitarias en servicios de alimentación), CEGAS y clientes de servicio técnico, mantención de maquinaria y educación: del levantamiento de requerimientos al despliegue en producción.',
+            'Sistemas web a medida para CBPFOOD (auditorías sanitarias en servicios de alimentación), RANFOR (venta de repuestos automotrices), CEGAS y clientes de servicio técnico, mantención de maquinaria y educación: del levantamiento de requerimientos al despliegue en producción.',
           fecha: '2025 – presente',
         },
         {
@@ -40,7 +40,7 @@ export const trayectoria = {
         {
           titulo: 'Freelance full stack developer',
           detalle:
-            'Custom web systems for CBPFOOD (food safety audits in food services), CEGAS and clients in technical service, machinery maintenance and education: from requirements gathering to production deployment.',
+            'Custom web systems for CBPFOOD (food safety audits in food services), RANFOR (auto parts sales), CEGAS and clients in technical service, machinery maintenance and education: from requirements gathering to production deployment.',
           fecha: '2025 – present',
         },
         {

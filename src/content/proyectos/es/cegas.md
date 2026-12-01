@@ -12,7 +12,7 @@ imagen: "/capturas/cegas.webp"
 repo: null
 demo: "https://cegas.cl"
 privado: true
-orden: 2
+orden: 3
 galeria:
   - src: /capturas/galeria/cegas-inspecciones.webp
     ancho: 1600

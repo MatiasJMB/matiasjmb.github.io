@@ -12,7 +12,7 @@ imagen: "/capturas/plataforma-flota.webp"
 repo: null
 demo: null
 privado: true
-orden: 4
+orden: 5
 galeria:
   - src: /capturas/galeria/flota-ordenes.webp
     ancho: 1000
