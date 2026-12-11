@@ -252,11 +252,11 @@ if (filaFiltro && botones.length) {
   const movilDe = (tarjeta: HTMLElement): Movil => {
     let m = moviles.get(tarjeta);
     if (!m) {
-      const enlace = tarjeta.querySelector<HTMLElement>('a')!;
+      const cuerpo = tarjeta.querySelector<HTMLElement>('.tarjeta-cuerpo')!;
       const pintar = () => {
         const { x, y, o } = m!;
-        enlace.style.transform = x.valor || y.valor ? `translate(${x.valor}px, ${y.valor}px)` : '';
-        enlace.style.opacity = o.valor < 1 ? String(Math.max(0, o.valor)) : '';
+        cuerpo.style.transform = x.valor || y.valor ? `translate(${x.valor}px, ${y.valor}px)` : '';
+        cuerpo.style.opacity = o.valor < 1 ? String(Math.max(0, o.valor)) : '';
       };
       m = {
         x: new Resorte(0, { respuesta: 0.4, alCambiar: pintar }),

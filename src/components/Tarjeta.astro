@@ -14,33 +14,47 @@ const captura = capturaDe(proyecto);
 const alt = t(lang, 'altCaptura').replace('{titulo}', d.titulo);
 const tipo = t(lang, d.tipo === 'cliente' ? 'tipoCliente' : d.tipo === 'propio' ? 'tipoPropio' : 'tipoDocencia');
 const meta = [tipo, ...d.stack.slice(0, 4)].join(' · ');
+const sitio = d.demo ? new URL(d.demo).hostname : null;
 ---
 
 <article class="tarjeta" data-entra data-item data-filtros={d.filtros.join(' ')}>
-  <a href={rutaProyecto(lang, slugDe(proyecto.id))}>
-    <div class="mat">
-      {
-        captura ? (
-          <img
-            src={captura.src}
-            srcset={captura.srcset}
-            sizes="(max-width:720px) 100vw, 520px"
-            width="1920"
-            height="1200"
-            alt={alt}
-            loading={prioridad ? 'eager' : 'lazy'}
-            decoding="async"
-          />
-        ) : (
-          <div class="sin-captura">{d.titulo}</div>
-        )
-      }
-    </div>
-    <div class="tarjeta-fila">
-      <h3 class="tarjeta-titulo">{d.titulo}</h3>
-      <span class="tarjeta-anio">{d.anio}</span>
-    </div>
-    <p class="tarjeta-resumen">{d.resumen}</p>
-    <p class="tarjeta-meta">{meta}</p>
-  </a>
+  <div class="tarjeta-cuerpo">
+    <a class="tarjeta-enlace" href={rutaProyecto(lang, slugDe(proyecto.id))}>
+      <div class="mat">
+        {
+          captura ? (
+            <img
+              src={captura.src}
+              srcset={captura.srcset}
+              sizes="(max-width:720px) 100vw, 520px"
+              width="1920"
+              height="1200"
+              alt={alt}
+              loading={prioridad ? 'eager' : 'lazy'}
+              decoding="async"
+            />
+          ) : (
+            <div class="sin-captura">{d.titulo}</div>
+          )
+        }
+      </div>
+      <div class="tarjeta-fila">
+        <h3 class="tarjeta-titulo">{d.titulo}</h3>
+        <span class="tarjeta-anio">{d.anio}</span>
+      </div>
+      <p class="tarjeta-resumen">{d.resumen}</p>
+      <p class="tarjeta-meta">{meta}</p>
+    </a>
+    {
+      d.demo && (
+        <p class="tarjeta-sitio">
+          <span class="tarjeta-punto" aria-hidden="true" />
+          {t(lang, 'enLinea')}
+          <a class="enlace" href={d.demo} rel="noopener" data-evento={`demo-${slugDe(proyecto.id)}`}>
+            {sitio}
+          </a>
+        </p>
+      )
+    }
+  </div>
 </article>

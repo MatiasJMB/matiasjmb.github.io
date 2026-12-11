@@ -101,12 +101,13 @@ Dirección de la skill taste: «quiet instrument» (seed 980560963), con paleta 
      - La fila se renderiza con `hidden` y JS se lo quita: sin JS se ven todos los proyectos y no hay filtro.
      - Al filtrar, las tarjetas que no coinciden reciben `hidden`. Un `<p class="solo" aria-live="polite">` anuncia «N proyectos».
    - **Grilla.** `grid-template-columns: repeat(2, 1fr)`, `gap: 56px 32px`; una columna en ≤720 px.
-   - **Tarjeta (`Tarjeta.astro`).** `<article>` con un `<a>` que la envuelve entera, hacia la ficha. Dentro:
+   - **Tarjeta (`Tarjeta.astro`).** `<article>` con un `<div class="tarjeta-cuerpo">` que contiene el `<a class="tarjeta-enlace">` (envuelve la tarjeta entera, hacia la ficha) y, solo si el proyecto tiene `demo`, la línea «En línea: <dominio>» como hermana del `<a>` (nunca anidada). Dentro del `<a>`:
      - `.mat`: fondo `--surface`, radio 10 px, `padding: clamp(10px, 1.6vw, 18px)`, `overflow: hidden`. Adentro va la captura: `<img>` 16:10, `object-fit: cover`, `object-position: top`, radio 6 px, `width`/`height` explícitos, `loading="lazy"` (las dos primeras van en `eager`), con `srcset` según «Capturas» más abajo y `sizes="(max-width:720px) 100vw, 520px"`. Si no hay captura, `.mat` muestra el título del proyecto centrado en `--step-head` y `--muted`, con relación 16:10.
      - Fila: título (`--step-lead`, 600) a la izquierda y año a la derecha (`--step-small`, `--muted`, tabular).
      - `resumen` en `--step-body`, `--ink`, 2 líneas como máximo (`line-clamp: 2`).
      - Una línea `--step-small` `--muted`: tipo («Cliente» / «Propio») · los primeros 4 elementos de `stack`, unidos con « · ».
      - Hover/focus-visible: la imagen escala 1 → 1.02 (300 ms) y el título se subraya. Foco visible con outline de 2 px en `--marca-fuerte` sobre el `<a>`.
+     - Fuera del `<a>`, solo con `demo`: `<p class="tarjeta-sitio">` con un punto naranjo `--marca` de 7 px y «En línea: <dominio>» / «Live: <dominio>» (`--step-small`, `--muted`); el dominio es un `.enlace` hacia `demo` con `rel="noopener"`, área táctil ampliada con `padding-block: 10px; margin-block: -10px`, y cuenta el evento `demo-<slug>`. Los estilos de la tarjeta cuelgan de `.tarjeta-enlace`, no de `.tarjeta a`, para no afectar a este enlace.
    - **Orden.** El de `orden`.
 3. **Experiencia (`Experiencia.astro`, reemplaza a `Trayectoria.astro`, `id="experiencia"`).**
    - h2 «Experiencia» / «Experience».
@@ -187,7 +188,7 @@ Guía: skill `apple-design` de dickwu (HIG de Apple, en `~/.claude/skills/apple-
   - El sistema manda (`dark-mode.md`): si `prefers-color-scheme` cambia, se olvida la elección guardada.
   - El cambio de tema cruza los colores en 250 ms (`html.tema-cambiando`).
 - **Cabecera:** sticky. Arriba es transparente. Con scroll (`.flotando`) pasa a fondo `--bg` al 86 % con `blur(20px) saturate(180%)` y un borde de scroll difuminado de 16 px. El 86 % mantiene `--muted` en ≥ 4,5:1 en el peor caso. Con transparencia reducida o contraste alto, fondo sólido (y borde con contraste alto). `.seccion` lleva `scroll-margin-top: 88px`.
-- **Filtro:** un solo `.filtro-indicador` naranjo de 3 px que se desliza al filtro activo. El activo también va en `--ink` 600, así que no depende solo del color. Las tarjetas que siguen visibles se reacomodan con FLIP de resorte sobre el `<a>`. Si el viaje supera el 60 % de la pantalla, aparecen con un fundido en su lugar.
+- **Filtro:** un solo `.filtro-indicador` naranjo de 3 px que se desliza al filtro activo. El activo también va en `--ink` 600, así que no depende solo del color. Las tarjetas que siguen visibles se reacomodan con FLIP de resorte sobre `.tarjeta-cuerpo` (el `<a>` y la línea «En línea»). Si el viaje supera el 60 % de la pantalla, aparecen con un fundido en su lugar.
 - **Respuesta al presionar** (100 ms): `.boton` 0.97, `.mat` de tarjeta 0.985, botones del filtro 0.96. Se desactiva con movimiento reducido.
 
 ## Despliegue

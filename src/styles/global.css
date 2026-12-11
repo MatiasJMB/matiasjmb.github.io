@@ -608,7 +608,7 @@ html.js [data-entra].entra {
 
   .boton:active,
   .filtro button:active,
-  .tarjeta a:active .mat {
+  .tarjeta-enlace:active .mat {
     transform: none;
   }
 }
@@ -668,7 +668,7 @@ html.js [data-entra].entra {
   }
 }
 
-.tarjeta a {
+.tarjeta-enlace {
   display: block;
   border-radius: var(--radio-mat);
   text-decoration: none;
@@ -685,7 +685,7 @@ html.js [data-entra].entra {
   transition: transform 100ms ease-out;
 }
 
-.tarjeta a:active .mat {
+.tarjeta-enlace:active .mat {
   transform: scale(0.985);
 }
 
@@ -744,8 +744,31 @@ html.js [data-entra].entra {
   color: var(--muted);
 }
 
-.tarjeta a:hover .tarjeta-titulo,
-.tarjeta a:focus-visible .tarjeta-titulo {
+.tarjeta-sitio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: var(--step-small);
+  color: var(--muted);
+}
+
+.tarjeta-punto {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--marca);
+}
+
+/* Área táctil más grande sin mover el diseño. */
+.tarjeta-sitio .enlace {
+  padding-block: 10px;
+  margin-block: -10px;
+}
+
+.tarjeta-enlace:hover .tarjeta-titulo,
+.tarjeta-enlace:focus-visible .tarjeta-titulo {
   text-decoration: underline;
   text-decoration-color: var(--marca);
   text-decoration-thickness: 2px;
@@ -753,8 +776,8 @@ html.js [data-entra].entra {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .tarjeta a:hover .mat img,
-  .tarjeta a:focus-visible .mat img {
+  .tarjeta-enlace:hover .mat img,
+  .tarjeta-enlace:focus-visible .mat img {
     transform: scale(1.02);
   }
 }

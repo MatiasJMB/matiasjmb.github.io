@@ -11,6 +11,7 @@ declare global {
 const ficha = location.pathname.match(/\/(?:proyectos|projects)\/([^/]+)/)?.[1] ?? null;
 
 const eventoDe = (enlace: HTMLAnchorElement): string | null => {
+  if (enlace.dataset.evento) return enlace.dataset.evento;
   const href = enlace.getAttribute('href') ?? '';
   if (href.endsWith('.pdf')) return 'cv-descarga';
   if (href.startsWith('mailto:')) return 'contacto-correo';
