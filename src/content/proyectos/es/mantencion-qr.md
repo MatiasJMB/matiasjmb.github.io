@@ -50,4 +50,4 @@ Un local gastronómico necesita registrar las mantenciones de sus máquinas en t
 
 ## Resultado
 
-La aplicación está en producción, en hosting cPanel.
+La aplicación estuvo en funcionamiento en un hosting cPanel y hoy no está en línea.

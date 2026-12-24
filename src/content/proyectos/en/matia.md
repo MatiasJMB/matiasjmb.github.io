@@ -36,9 +36,9 @@ I work with several coding agent sessions at once (Claude Code), each with its o
 
 - I wrote a Node.js server, with no frameworks, that reads the session logs in read-only mode and pushes changes to the panel with Server-Sent Events. It only listens on 127.0.0.1 and rejects any other host.
 - I drew the office with Canvas 2D in isometric projection: each session is a character at its desk, the sky follows the time and the real weather, and there is a break room with six animated games.
-- I added a lead that hands out tasks to a team of agents with the Agent SDK. Each task runs in its own git worktree, inside a bubblewrap sandbox with no network, and its branch is merged automatically once the tests pass. The queue runs two at a time and pauses at 90 % of the usage limit.
+- I added background tasks with the Agent SDK: I hand over a task and the assistant works on it while I do something else, one at a time. Each task runs in its own git worktree, inside a bubblewrap sandbox with no network, and its branch is merged automatically once the tests pass. The queue pauses at 90 % of the usage limit.
 - Session permissions and questions are answered with one button from the panel, and you can talk to the assistant with local transcription (whisper.cpp).
-- I made it reachable from my iPhone through Tailscale, as an installable app, with Web Push notifications implemented without libraries (VAPID, ES256 and aes128gcm encryption) and a Telegram bot to approve, reject or stop tasks.
+- I made it reachable from my iPhone through Tailscale, as an installable app, with Web Push notifications implemented without libraries (VAPID, ES256 and aes128gcm encryption) and a Telegram bot that sends files.
 
 ## Result
 

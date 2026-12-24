@@ -32,7 +32,7 @@ const es = {
 
   sobreMiTitulo: 'Sobre mí',
   sobreMi: [
-    'Soy ingeniero civil en informática, egresado de la Universidad de Playa Ancha en 2025. Trabajo como desarrollador full stack independiente: levanto los requerimientos con cada cliente, construyo el sistema completo y lo dejo funcionando en su servidor.',
+    'Soy ingeniero civil en informática, titulado de la Universidad de Playa Ancha. Trabajo como desarrollador full stack independiente: levanto los requerimientos con cada cliente, construyo el sistema completo y lo dejo funcionando en su servidor.',
     'Me interesa el software que resuelve problemas concretos de un negocio, como auditorías, cotizaciones, certificados u órdenes de trabajo. Trabajo principalmente con Node.js (Express y NestJS), React o Vue y SQL, y también he diseñado una arquitectura serverless en AWS.',
   ],
 
@@ -111,7 +111,7 @@ const en: Ui = {
 
   sobreMiTitulo: 'About',
   sobreMi: [
-    'I graduated in Civil Engineering in Computer Science from Universidad de Playa Ancha in 2025. I work as an independent full stack developer: I gather requirements with each client, build the complete system and leave it running on their server.',
+    'I hold a degree in Civil Engineering in Computer Science from Universidad de Playa Ancha. I work as an independent full stack developer: I gather requirements with each client, build the complete system and leave it running on their server.',
     "I'm drawn to software that solves concrete business problems, such as audits, quotes, certificates or work orders. I work mainly with Node.js (Express and NestJS), React or Vue and SQL, and I have also designed a serverless architecture on AWS.",
   ],
 

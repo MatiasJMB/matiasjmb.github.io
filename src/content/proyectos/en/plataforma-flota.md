@@ -4,7 +4,7 @@ resumen: "Custom web system for a truck fleet service company."
 tipo: "cliente"
 cliente: "Confidential client"
 rol: "Full stack developer"
-periodo: "Aug 2026 – present"
+periodo: "Aug – Nov 2026"
 anio: 2026
 stack: ["Node.js", "Express 5", "MySQL", "React", "TypeScript", "Python", "pandas"]
 filtros: [node, mysql, react, python]

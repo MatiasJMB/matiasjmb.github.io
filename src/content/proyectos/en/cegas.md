@@ -4,13 +4,13 @@ resumen: "Web system for inspections, PDF certificates and payments at a gas ins
 tipo: "cliente"
 cliente: "CEGAS"
 rol: "Full stack developer"
-periodo: "Aug 2026 – present"
+periodo: "2026"
 anio: 2026
 stack: ["Node.js", "Express", "EJS", "MySQL", "bcrypt", "reCAPTCHA v3", "cPanel"]
 filtros: [node, mysql]
 imagen: "/capturas/cegas.webp"
 repo: null
-demo: "https://cegas.cl"
+demo: null
 privado: true
 orden: 3
 galeria:

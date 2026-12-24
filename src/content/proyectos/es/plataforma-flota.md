@@ -4,7 +4,7 @@ resumen: "Sistema web a medida para un servicio técnico de flota de camiones."
 tipo: "cliente"
 cliente: "Cliente confidencial"
 rol: "Desarrollador full stack"
-periodo: "ago 2026 – presente"
+periodo: "ago – nov 2026"
 anio: 2026
 stack: ["Node.js", "Express 5", "MySQL", "React", "TypeScript", "Python", "pandas"]
 filtros: [node, mysql, react, python]

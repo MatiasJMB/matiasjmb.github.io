@@ -36,9 +36,9 @@ Trabajo con varias sesiones de agentes de programación a la vez (Claude Code), 
 
 - Escribí un servidor en Node.js, sin frameworks, que lee en solo lectura los registros de las sesiones y envía los cambios al panel con Server-Sent Events. Solo escucha en 127.0.0.1 y rechaza cualquier otro host.
 - Dibujé la oficina con Canvas 2D en proyección isométrica: cada sesión es un personaje en su escritorio, el cielo sigue la hora y el clima real, y hay una sala de descanso con seis juegos animados.
-- Agregué un jefe que reparte encargos a un equipo de agentes con el Agent SDK. Cada encargo corre en su propio worktree de git, dentro de un sandbox de bubblewrap sin red, y su rama se integra sola cuando pasan las pruebas. La cola trabaja de a dos y se frena al 90 % del límite de uso.
+- Agregué los encargos en segundo plano con el Agent SDK: le paso una tarea y el asistente la hace mientras yo sigo en otra cosa, de a una por vez. Cada encargo corre en su propio worktree de git, dentro de un sandbox de bubblewrap sin red, y su rama se integra sola cuando pasan las pruebas. La cola se frena al 90 % del límite de uso.
 - Los permisos y las preguntas de las sesiones se responden con un botón desde el panel, y se puede hablar con el asistente con transcripción local (whisper.cpp).
-- Lo dejé accesible desde el iPhone por Tailscale, como app instalable, con avisos Web Push implementados sin librerías (VAPID, ES256 y cifrado aes128gcm) y un bot de Telegram para aprobar, rechazar o detener encargos.
+- Lo dejé accesible desde el iPhone por Tailscale, como app instalable, con avisos Web Push implementados sin librerías (VAPID, ES256 y cifrado aes128gcm) y un bot de Telegram que envía los archivos.
 
 ## Resultado
 

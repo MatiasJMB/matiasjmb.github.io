@@ -50,4 +50,4 @@ A food service location needs to record maintenance on its machines in the field
 
 ## Outcome
 
-The application is in production, on cPanel hosting.
+The application ran on cPanel hosting and is no longer online.
